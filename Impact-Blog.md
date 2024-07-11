@@ -2,7 +2,7 @@
 
 **Objective:** Enhance user comprehension and engagement by effectively communicating the purpose and benefits of a documentation overhaul.
 
-### Key Results:
+### Key Results
 
 - **Comprehensiveness of Explanation**:
     - Ensure that the blog post covers all essential aspects of the concept, providing a clear and thorough explanation that leaves no major questions unanswered.
