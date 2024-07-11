@@ -17,6 +17,8 @@
 
 Technical writing, content strategy, collaboration, user research, visual design, and usability testing.
 
+### Examples
+
 Internal view of Known Issues
 <img width="1000" alt="writingsampleknownissues" src="https://github.com/savannahmwynn/savannahmwynn.github.io/assets/175337742/43acbd58-c5c9-4975-a884-3229431937c4">
 
